@@ -16,7 +16,7 @@ cd FWABackEnd
 
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
 
-.\.venv\Scripts\Activate.ps1
+.venv\Scripts\Activate.ps1
 
 python -m uvicorn main:app --reload
 
